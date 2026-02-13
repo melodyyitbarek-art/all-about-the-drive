@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All About The Drive - Auto Repair</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #111;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background: black;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            color: red;
+            margin-bottom: 10px;
+        }
+
+        .section {
+            padding: 40px 20px;
+        }
+
+        .phone {
+            font-size: 28px;
+            color: #00ff88;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background: red;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #000;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>All About The Drive</h1>
+    <p>Roadside & Residential Auto Repair</p>
+</header>
+
+<div class="section">
+    <h2>On Call / Call for Appointment</h2>
+    <p class="phone">401-390-0541</p>
+    <a class="btn" href="tel:4013900541">Call Now</a>
+</div>
+
+<div class="section">
+    <h2>Contact</h2>
+    <p>CEO: Louis Delgado</p>
+    <p>Email: allaboutthedrive29@gmail.com</p>
+</div>
+
+<footer>
+    © 2026 All About The Drive | Roadside Auto Repair
+</footer>
+
+</body>
+</html>
